@@ -1,0 +1,296 @@
+.black {
+    position: relative;
+    height: 48px;
+    width: 1000vh;
+    padding-left: 300px;
+    padding-top: 15px;
+    color: white;
+    background-color: #000;
+}
+
+a {
+    color: white;
+}
+
+.language {
+    color: white;
+    position: relative;
+    left: 1300px;
+    bottom: 35px;
+    cursor: pointer;
+}
+
+
+h1 {
+    position: relative;
+    left: 100px;
+}
+
+.A1 {
+    position: relative;
+    left: 600px;
+    bottom: 40px;
+}
+
+.A2 {
+    position: relative;
+    left: 750px;
+    bottom: 80px;
+}
+
+.A3 {
+    position: relative;
+    left: 900px;
+    bottom: 120px;
+}
+
+.search img {
+    position: relative;
+    width: 30px;
+    left: 1320px;
+    bottom: 155px;
+}
+
+.what {
+    position: relative;
+    width: 200px;
+    height: 20px;
+    left: 1100px;
+    bottom: 190px;
+}
+
+.hert img {
+    position: relative;
+    width: 30px;
+    left: 1400px;
+    bottom: 220px;
+}
+
+
+.korz img {
+    position: relative;
+    width: 30px;
+    left: 1480px;
+    bottom: 250px;
+}
+
+
+.men {
+    position: relative;
+    left: 100px;
+    bottom: 200px;
+}
+
+
+.rasm img {
+    position: relative;
+    width: 892px;
+    height: 344px;
+    left: 500px;
+    bottom: 550px;
+}
+
+.cat {
+    width: 100px;
+    position: relative;
+    bottom: 500px;
+    left: 20px;
+    color: red;
+}
+
+
+.phone img {
+    border: 1px solid black;
+    position: relative;
+    width: 100px;
+    bottom: 500px;
+    padding: 10px;
+
+}
+
+.phone h4 {
+    position: relative;
+    bottom: 500px;
+}
+
+
+.comp img {
+    position: relative;
+    width: 100px;
+    border: 1px solid black;
+    padding: 10px;
+    left: 300px;
+    bottom: 600px;
+}
+
+
+.comp h4 {
+    position: relative;
+    bottom: 750px;
+    left: 300px;
+
+}
+
+.smart img {
+    position: relative;
+    width: 100px;
+    border: 1px solid black;
+    left: 550px;
+    bottom: 750px;
+}
+
+.smart h4 {
+    position: relative;
+    left: 550px;
+    bottom: 920px;
+}
+
+.cam img {
+    position: relative;
+    border: 1px solid black;
+    width: 100px;
+    left: 750px;
+    padding: 10px;
+    bottom: 920px;
+}
+
+.cam h4 {
+    position: relative;
+    left: 750px;
+    bottom: 1100px;
+}
+
+
+.this {
+    position: relative;
+    bottom: 900px;
+    left: 20px;
+    color: red;
+}
+
+.sel {
+    position: relative;
+    bottom: 900px;
+}
+
+
+.coat{
+    position: relative;
+    width: 200px; 
+    bottom: 1250px;
+left: 200px;
+}
+
+
+/* .ss{
+    position: relative;
+    height: 400px;
+    width: 400px;
+    border: 1px solid grey;
+    background-color: rgb(240, 237, 237);
+    bottom: 900px ;
+    left: 100px;
+}
+
+.aa{
+    position: relative;
+    bottom: 1150px;
+    left: 90px;
+} */
+
+
+
+/* Сетка товаров */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Карточка товара */
+.product-card {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Изображение товара */
+.product-image {
+  position: relative;
+}
+
+.product-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Иконки сердечка и глаза */
+.icons {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.icon-heart, .icon-eye {
+  background-color: #fff;
+  border-radius: 50%;
+  padding: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 16px;
+}
+
+/* Название товара */
+.product-card h3 {
+  margin: 10px 0 5px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Цены */
+.price {
+  margin-bottom: 5px;
+}
+
+.current-price {
+  color: #ff3e00;
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.old-price {
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* Рейтинг */
+.rating {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  color: #ffb800;
+}
+
+.rating .reviews {
+  color: #555;
+  font-size: 13px;
+  margin-left: 5px;
+}
+.product-card{
+    position: relative;
+    bottom: 900px;
+}
